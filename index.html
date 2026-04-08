@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Panic Security AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Panic Security AI</h1>
+
+  <textarea id="inputText" placeholder="Paste message here..."></textarea>
+  <button onclick="analyzeText()">Analyze</button>
+
+  <div class="results">
+
+    <!-- Panic Meter -->
+    <div class="meter">
+      <div class="semi-circle">
+        <div id="needle"></div>
+      </div>
+      <p>Panic Level</p>
+    </div>
+
+    <h2 id="status">--</h2>
+
+    <div class="card">
+      <h3>Credibility</h3>
+      <p id="score"></p>
+    </div>
+
+    <div class="card">
+      <h3>Language</h3>
+      <p id="language"></p>
+    </div>
+
+    <div class="card">
+      <h3>Emotion</h3>
+      <p id="emotion"></p>
+    </div>
+
+    <div class="card">
+      <h3>Explanation</h3>
+      <p id="explanation"></p>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
